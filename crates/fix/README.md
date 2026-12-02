@@ -1,6 +1,5 @@
 # trade8 fix - FIX 4.2/4.4 Client-Role Codec
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](../../../LICENSE)
-[![Built with Rust](https://img.shields.io/badge/Built%20with-Rust-orange.svg)](https://www.rust-lang.org/)
 [![Docs](https://img.shields.io/badge/docs/read-3aa757.svg)](https://trade8.dev/docs/sdk/facade)
 [![Website](https://img.shields.io/badge/website-trade8.dev-1a73e8.svg)](https://trade8.dev/docs/sdk)
 
@@ -20,7 +19,7 @@ in Trade8:Router.
 FIX session engines are heavy; the desk side only needs the client half:
 build outbound messages with exact field layouts, parse execution reports,
 and verify checksums/framing. Typed builders + a strict decoder keep the
-wire byte-true while Rust owns the memory.
+wire byte-true with memory owned in-process.
 
 ## 3. Architecture & High-Level Design
 
